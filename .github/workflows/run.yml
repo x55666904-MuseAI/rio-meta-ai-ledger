@@ -1,7 +1,5 @@
 name: collatz-ledger
 on:
-  schedule:
-    - cron: "3,23,43 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
