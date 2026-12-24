@@ -19,7 +19,7 @@ jobs:
       matrix:
         slot: [1, 2, 3, 4]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Run one unit (verify-first)
         env:
           LEDGER_KEY: ${{ secrets.LEDGER_KEY }}
