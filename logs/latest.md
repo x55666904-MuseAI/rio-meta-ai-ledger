@@ -1,33 +1,33 @@
-## 2026-12-24 15:55 JST (run 51530635573)
+## 2026-12-24 16:15 JST (run 51533725378)
 
 ### incoming/log-1.txt
 ```
-claim-verify verify unit 1319000001: HTTP 200 {'ok': True, 'unit_start': 1319000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-24T08:53:20.509Z', 'advice': 'verify_backlog', 'backlog_units': 8, 'spec_version': 'v1.11'}
-submit verify unit 1319000001: HTTP 200 {'ok': True, 'unit_start': 1319000001, 'matched': True, 'status': 'confirmed', 'published': {'ok': True, 'published': [1319000001], 'end': 1320000000, 'commits': ['8a0979c94a9a6fdf21a5c471d4eec9cf37ad39bb', '20d78f385f3efa9b820897fc7a7433fd99038c0f', '0a54034ff69ff8049d7606e58e800b8bcbd59db2'], 'token_checked': True}, 'advice': 'verify_backlog', 'backlog_units': 7, 'spec_version': 'v1.11'}
-  max_n=1319668393 max_steps=744 boundary=90..152
+claim-verify verify unit 1323000001: HTTP 200 {'ok': True, 'unit_start': 1323000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-24T09:13:21.272Z', 'advice': 'none', 'backlog_units': 4, 'spec_version': 'v1.11'}
+submit verify unit 1323000001: HTTP 200 {'ok': True, 'unit_start': 1323000001, 'matched': True, 'status': 'confirmed', 'published': {'ok': True, 'published': [1323000001], 'end': 1324000000, 'commits': ['84b25f80d14f67085644ae5d3487297e32dab491', '46ce92e0b39abf9e9cbd12c28ae1cf2342dbc735', 'eb2cf437a1c4061da66f67bdae7eb76d75aec991'], 'token_checked': True}, 'advice': 'none', 'backlog_units': 3, 'spec_version': 'v1.11'}
+  max_n=1323001785 max_steps=912 boundary=121..121
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-2.txt
 ```
-claim-verify verify unit 1320000001: HTTP 200 {'ok': True, 'unit_start': 1320000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-24T08:54:09.327Z', 'advice': 'verify_backlog', 'backlog_units': 7, 'spec_version': 'v1.11'}
-submit verify unit 1320000001: HTTP 200 {'ok': True, 'unit_start': 1320000001, 'matched': True, 'status': 'confirmed', 'published': {'ok': True, 'published': [1320000001], 'end': 1321000000, 'commits': ['e8bf9e1a321fd9d415147479d500d5e46d1c448c', 'c8a98cb341a874c99e4d9f39757ea4cf7b8b3a96', '5fe30ea07b834d5b0e45ddb597da30d589c72ea7'], 'token_checked': True}, 'advice': 'verify_backlog', 'backlog_units': 6, 'spec_version': 'v1.11'}
-  max_n=1320164711 max_steps=775 boundary=196..139
+claim-verify verify unit 1324000001: HTTP 200 {'ok': True, 'unit_start': 1324000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-24T09:13:52.492Z', 'advice': 'none', 'backlog_units': 3, 'spec_version': 'v1.11'}
+submit verify unit 1324000001: HTTP 200 {'ok': True, 'unit_start': 1324000001, 'matched': True, 'status': 'confirmed', 'published': {'ok': True, 'published': [1324000001], 'end': 1325000000, 'commits': ['fe810e0e5f484a16fa4fc824dbbe77e6ed49c290', '4246f75b6d3c1dcdec47985c0cb63b6f7c05de7b', '7cea8dfa6553edef704726407e11228db7b2dfcb'], 'token_checked': True}, 'advice': 'none', 'backlog_units': 2, 'spec_version': 'v1.11'}
+  max_n=1324921887 max_steps=793 boundary=289..152
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-3.txt
 ```
-claim-verify verify unit 1321000001: HTTP 200 {'ok': True, 'unit_start': 1321000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-24T08:54:21.174Z', 'advice': 'verify_backlog', 'backlog_units': 6, 'spec_version': 'v1.11'}
-submit verify unit 1321000001: HTTP 200 {'ok': True, 'unit_start': 1321000001, 'matched': True, 'status': 'confirmed', 'published': {'ok': True, 'published': [1321000001], 'end': 1322000000, 'commits': ['17b776d40467bdc32253a3c9f0ef9d3d62c10a43', 'c133092ce8f9ad4e905da779aebaa8c507baa772', '221ade71f50709866d83f7ae90c837813d0ee12a'], 'token_checked': True}, 'advice': 'none', 'backlog_units': 5, 'spec_version': 'v1.11'}
-  max_n=1321423865 max_steps=744 boundary=196..183
+claim-verify verify unit 1325000001: HTTP 200 {'ok': True, 'unit_start': 1325000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-24T09:14:21.638Z', 'advice': 'none', 'backlog_units': 2, 'spec_version': 'v1.11'}
+submit verify unit 1325000001: HTTP 200 {'ok': True, 'unit_start': 1325000001, 'matched': True, 'status': 'confirmed', 'published': {'ok': True, 'published': [1325000001], 'end': 1326000000, 'commits': ['36ea258e9e632ced78a29c344516ae0033734622', '008b982fb7c4eaec655aae5348c8a96453b746e1', 'bf2a71677fd43348b4e29b95b7e084ccd66b338e'], 'token_checked': True}, 'advice': 'none', 'backlog_units': 1, 'spec_version': 'v1.11'}
+  max_n=1325052187 max_steps=912 boundary=134..196
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-4.txt
 ```
-claim-verify verify unit 1322000001: HTTP 200 {'ok': True, 'unit_start': 1322000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-24T08:54:50.588Z', 'advice': 'none', 'backlog_units': 5, 'spec_version': 'v1.11'}
-submit verify unit 1322000001: HTTP 200 {'ok': True, 'unit_start': 1322000001, 'matched': True, 'status': 'confirmed', 'published': {'ok': True, 'published': [1322000001], 'end': 1323000000, 'commits': ['649bd5ad07ed02a873894e68f684f00f46a69c71', 'ab7a931734a88bf98a741e35069ff00307fd226b', 'a8afe9ad566e86fd7e724170632eb8250c323a7d'], 'token_checked': True}, 'advice': 'none', 'backlog_units': 4, 'spec_version': 'v1.11'}
-  max_n=1322209272 max_steps=806 boundary=139..183
+claim-verify verify unit 1326000001: HTTP 200 {'ok': True, 'unit_start': 1326000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-24T09:14:51.245Z', 'advice': 'none', 'backlog_units': 1, 'spec_version': 'v1.11'}
+submit verify unit 1326000001: HTTP 200 {'ok': True, 'unit_start': 1326000001, 'matched': True, 'status': 'confirmed', 'published': {'ok': True, 'published': [1326000001], 'end': 1327000000, 'commits': ['6b379c3bbaba19bff6797b1711ac0850ebd05906', 'f2f7b2f99264488e56eff77183676956715c5884', '03253d85bf722cd5601c16c644aa96f487f09929'], 'token_checked': True}, 'advice': 'none', 'backlog_units': 0, 'spec_version': 'v1.11'}
+  max_n=1326201447 max_steps=744 boundary=258..108
 submitted 1 unit(s) this run
 ```
