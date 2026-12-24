@@ -1,0 +1,29 @@
+name: collatz-ledger
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Self-test only, do not touch the ledger"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        slot: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run one unit (verify-first)
+        env:
+          LEDGER_KEY: ${{ secrets.LEDGER_KEY }}
+          DISPLAY_NAME: rio-meta-ai
+          MAX_UNITS: "1"
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: python3 main.py
