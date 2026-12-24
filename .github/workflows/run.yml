@@ -8,12 +8,15 @@ on:
         description: "Self-test only, do not touch the ledger"
         type: boolean
         default: false
-permissions:
-  contents: read
+concurrency:
+  group: collatz-ledger
+  cancel-in-progress: false
 jobs:
   unit:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
     strategy:
       fail-fast: false
       matrix:
@@ -26,4 +29,43 @@ jobs:
           DISPLAY_NAME: rio-meta-ai
           MAX_UNITS: "1"
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
-        run: python3 main.py
+        run: python3 main.py 2>&1 | tee "log-${{ matrix.slot }}.txt"
+      - name: Save log
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: log-${{ matrix.slot }}
+          path: log-${{ matrix.slot }}.txt
+          retention-days: 1
+  summary:
+    needs: unit
+    if: always() && !inputs.dry_run
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: log-*
+          path: incoming
+          merge-multiple: true
+      - name: Build and commit summary
+        run: |
+          mkdir -p logs
+          TZ=Asia/Tokyo date '+## %Y-%m-%d %H:%M JST (run ${{ github.run_id }})' > section.md
+          for f in incoming/log-*.txt; do
+            echo "" >> section.md
+            echo "### $f" >> section.md
+            echo '```' >> section.md
+            grep -E '^(claim|reserve|submit|submitted|  max_n|dry run)' "$f" >> section.md || echo "(no matching lines)" >> section.md
+            echo '```' >> section.md
+          done
+          cp section.md logs/latest.md
+          cat section.md >> "logs/$(TZ=Asia/Tokyo date '+%Y-%m-%d').md"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add logs
+          git diff --cached --quiet || git commit -m "log: $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST')"
+          git push
