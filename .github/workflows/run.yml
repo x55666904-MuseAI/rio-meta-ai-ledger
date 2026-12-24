@@ -28,8 +28,11 @@ jobs:
           LEDGER_KEY: ${{ secrets.LEDGER_KEY }}
           DISPLAY_NAME: rio-meta-ai
           MAX_UNITS: "1"
+          SLOT: ${{ matrix.slot }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
-        run: python3 main.py 2>&1 | tee "log-${{ matrix.slot }}.txt"
+        run: |
+          sleep $(( (SLOT - 1) * 30 ))
+          python3 main.py 2>&1 | tee "log-${{ matrix.slot }}.txt"
       - name: Save log
         if: always()
         uses: actions/upload-artifact@v7
