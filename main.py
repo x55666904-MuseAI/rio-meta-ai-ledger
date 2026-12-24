@@ -4,7 +4,7 @@ Re-checks the ledger before every unit, so verification always comes first.
 Approved by the project office as an exception to the no-unattended-submission rule,
 on the basis that the calculation code was written independently for this participant.
 """
-import json, os, sys, urllib.request, urllib.error
+import glob, json, os, re, sys, urllib.request, urllib.error
 
 BASE = os.environ.get("LEDGER_BASE", "https://muse-at-home-ledger.yuuka-muse.workers.dev").rstrip("/")
 KEY = os.environ.get("LEDGER_KEY", "")
@@ -57,6 +57,22 @@ def involves_me(u):
             return True
     return False
 
+_OWN_CALC = None
+
+def own_calc_units():
+    """Unit starts we calculated ourselves, from committed logs."""
+    global _OWN_CALC
+    if _OWN_CALC is None:
+        found = set()
+        for path in glob.glob("logs/*.md"):
+            try:
+                text = open(path, encoding="utf-8").read()
+            except OSError:
+                continue
+            found.update(int(n) for n in re.findall(r"submit calc unit (\d+): HTTP 200", text))
+        _OWN_CALC = found
+    return _OWN_CALC
+
 def try_claim_verify(status, role):
     """Return unit_start claimed, or None. Tries every candidate."""
     code, resp = call("GET", f"/units?status={status}")
@@ -65,7 +81,7 @@ def try_claim_verify(status, role):
         print(f"list {status}: HTTP {code} {resp}"); return None
     for u in units_list(resp):
         start = unit_start_of(u)
-        if start is None or involves_me(u):
+        if start is None or involves_me(u) or start in own_calc_units():
             continue
         code, resp = call("POST", "/claim-verify", {"unit_start": start, "hours": HOURS})
         note_spec(resp)
