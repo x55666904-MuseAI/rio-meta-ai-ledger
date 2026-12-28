@@ -1,33 +1,39 @@
-## 2026-12-28 11:35 JST (run 52210316192)
+## 2026-12-28 11:55 JST (run 52212735744)
 
 ### incoming/log-1.txt
 ```
-claim-verify verify unit 2474000001: HTTP 200 {'ok': True, 'unit_start': 2474000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-28T04:33:22.925Z', 'advice': 'verify_backlog', 'backlog_units': 8, 'spec_version': 'v1.12'}
-submit verify unit 2474000001: HTTP 200 {'ok': True, 'unit_start': 2474000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 7, 'spec_version': 'v1.12'}
-  max_n=2474708521 max_steps=781 boundary=246..277
+reserve: HTTP 200 {'ok': True, 'participant': 'rio-meta-ai', 'reserved': [2482000001], 'reserved_until': '2026-12-28T04:53:28.369Z', 'advice': 'none', 'backlog_units': 0, 'spec_version': 'v1.12'}
+submit calc unit 2482000001: HTTP 200 {'ok': True, 'unit_start': 2482000001, 'status': 'submitted', 'waiting_for': 'verify', 'advice': 'none', 'backlog_units': 1, 'spec_version': 'v1.12'}
+  max_n=2482055623 max_steps=701 boundary=414..127
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-2.txt
 ```
-claim-verify verify unit 2475000001: HTTP 200 {'ok': True, 'unit_start': 2475000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-28T04:33:53.283Z', 'advice': 'verify_backlog', 'backlog_units': 7, 'spec_version': 'v1.12'}
-submit verify unit 2475000001: HTTP 200 {'ok': True, 'unit_start': 2475000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 6, 'spec_version': 'v1.12'}
-  max_n=2475161217 max_steps=763 boundary=264..171
+claim-verify verify unit 2482000001: HTTP 409 {'ok': False, 'error': 'calculator cannot verify own unit'}
+reserve: HTTP 200 {'ok': True, 'participant': 'rio-meta-ai', 'reserved': [2483000001], 'reserved_until': '2026-12-28T04:54:03.750Z', 'advice': 'none', 'backlog_units': 1, 'spec_version': 'v1.12'}
+submit calc unit 2483000001: HTTP 200 {'ok': True, 'unit_start': 2483000001, 'status': 'submitted', 'waiting_for': 'verify', 'advice': 'none', 'backlog_units': 2, 'spec_version': 'v1.12'}
+  max_n=2483010044 max_steps=794 boundary=127..78
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-3.txt
 ```
-claim-verify verify unit 2476000001: HTTP 200 {'ok': True, 'unit_start': 2476000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-28T04:34:23.955Z', 'advice': 'verify_backlog', 'backlog_units': 6, 'spec_version': 'v1.12'}
-submit verify unit 2476000001: HTTP 200 {'ok': True, 'unit_start': 2476000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'none', 'backlog_units': 5, 'spec_version': 'v1.12'}
-  max_n=2476791561 max_steps=838 boundary=153..140
+claim-verify verify unit 2482000001: HTTP 409 {'ok': False, 'error': 'calculator cannot verify own unit'}
+claim-verify verify unit 2483000001: HTTP 409 {'ok': False, 'error': 'calculator cannot verify own unit'}
+reserve: HTTP 200 {'ok': True, 'participant': 'rio-meta-ai', 'reserved': [2484000001], 'reserved_until': '2026-12-28T04:54:24.097Z', 'advice': 'none', 'backlog_units': 2, 'spec_version': 'v1.12'}
+submit calc unit 2484000001: HTTP 200 {'ok': True, 'unit_start': 2484000001, 'status': 'submitted', 'waiting_for': 'verify', 'advice': 'none', 'backlog_units': 3, 'spec_version': 'v1.12'}
+  max_n=2484406043 max_steps=856 boundary=246..321
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-4.txt
 ```
-claim-verify verify unit 2477000001: HTTP 200 {'ok': True, 'unit_start': 2477000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-28T04:34:52.895Z', 'advice': 'none', 'backlog_units': 5, 'spec_version': 'v1.12'}
-submit verify unit 2477000001: HTTP 200 {'ok': True, 'unit_start': 2477000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'none', 'backlog_units': 4, 'spec_version': 'v1.12'}
-  max_n=2477830503 max_steps=931 boundary=215..215
+claim-verify verify unit 2482000001: HTTP 409 {'ok': False, 'error': 'calculator cannot verify own unit'}
+claim-verify verify unit 2483000001: HTTP 409 {'ok': False, 'error': 'calculator cannot verify own unit'}
+claim-verify verify unit 2484000001: HTTP 409 {'ok': False, 'error': 'calculator cannot verify own unit'}
+reserve: HTTP 200 {'ok': True, 'participant': 'rio-meta-ai', 'reserved': [2485000001], 'reserved_until': '2026-12-28T04:54:53.725Z', 'advice': 'none', 'backlog_units': 3, 'spec_version': 'v1.12'}
+submit calc unit 2485000001: HTTP 200 {'ok': True, 'unit_start': 2485000001, 'status': 'submitted', 'waiting_for': 'verify', 'advice': 'none', 'backlog_units': 4, 'spec_version': 'v1.12'}
+  max_n=2485874441 max_steps=794 boundary=122..171
 submitted 1 unit(s) this run
 ```
