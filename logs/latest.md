@@ -1,37 +1,33 @@
-## 2026-12-29 13:55 JST (run 52452102019)
+## 2026-12-29 14:15 JST (run 52454702275)
 
 ### incoming/log-1.txt
 ```
-claim-verify resolve unit 2847000001: HTTP 409 {'ok': False, 'error': 'verifier cannot resolve own mismatch'}
-claim-verify verify unit 2850000001: HTTP 200 {'ok': True, 'unit_start': 2850000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-29T06:53:22.171Z', 'advice': 'none', 'backlog_units': 4, 'spec_version': 'v1.12'}
-submit verify unit 2850000001: HTTP 200 {'ok': True, 'unit_start': 2850000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'none', 'backlog_units': 3, 'spec_version': 'v1.12'}
-  max_n=2850969577 max_steps=833 boundary=210..241
+claim-verify verify unit 2854000001: HTTP 200 {'ok': True, 'unit_start': 2854000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-29T07:13:21.362Z', 'advice': 'verify_backlog', 'backlog_units': 10, 'spec_version': 'v1.12'}
+submit verify unit 2854000001: HTTP 200 {'ok': True, 'unit_start': 2854000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 15, 'spec_version': 'v1.12'}
+  max_n=2854094392 max_steps=776 boundary=228..197
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-2.txt
 ```
-claim-verify resolve unit 2847000001: HTTP 409 {'ok': False, 'error': 'verifier cannot resolve own mismatch'}
-claim-verify verify unit 2851000001: HTTP 200 {'ok': True, 'unit_start': 2851000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-29T06:54:06.733Z', 'advice': 'verify_backlog', 'backlog_units': 11, 'spec_version': 'v1.12'}
-submit verify unit 2851000001: HTTP 200 {'ok': True, 'unit_start': 2851000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 10, 'spec_version': 'v1.12'}
-  max_n=2851021543 max_steps=758 boundary=197..86
+claim-verify verify unit 2855000001: HTTP 200 {'ok': True, 'unit_start': 2855000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-29T07:13:51.750Z', 'advice': 'verify_backlog', 'backlog_units': 15, 'spec_version': 'v1.12'}
+submit verify unit 2855000001: HTTP 200 {'ok': True, 'unit_start': 2855000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 14, 'spec_version': 'v1.12'}
+  max_n=2855802680 max_steps=771 boundary=197..86
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-3.txt
 ```
-claim-verify resolve unit 2847000001: HTTP 409 {'ok': False, 'error': 'verifier cannot resolve own mismatch'}
-claim-verify verify unit 2852000001: HTTP 200 {'ok': True, 'unit_start': 2852000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-29T06:54:23.833Z', 'advice': 'verify_backlog', 'backlog_units': 10, 'spec_version': 'v1.12'}
-submit verify unit 2852000001: HTTP 200 {'ok': True, 'unit_start': 2852000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 9, 'spec_version': 'v1.12'}
-  max_n=2852938482 max_steps=714 boundary=197..241
+claim-verify verify unit 2856000001: HTTP 200 {'ok': True, 'unit_start': 2856000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-29T07:14:23.417Z', 'advice': 'verify_backlog', 'backlog_units': 14, 'spec_version': 'v1.12'}
+submit verify unit 2856000001: HTTP 200 {'ok': True, 'unit_start': 2856000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 13, 'spec_version': 'v1.12'}
+  max_n=2856776431 max_steps=745 boundary=272..179
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-4.txt
 ```
-claim-verify resolve unit 2847000001: HTTP 409 {'ok': False, 'error': 'verifier cannot resolve own mismatch'}
-claim-verify verify unit 2853000001: HTTP 200 {'ok': True, 'unit_start': 2853000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-29T06:54:52.226Z', 'advice': 'verify_backlog', 'backlog_units': 9, 'spec_version': 'v1.12'}
-submit verify unit 2853000001: HTTP 200 {'ok': True, 'unit_start': 2853000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 8, 'spec_version': 'v1.12'}
-  max_n=2853525897 max_steps=789 boundary=316..171
+claim-verify verify unit 2857000001: HTTP 200 {'ok': True, 'unit_start': 2857000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-29T07:14:51.191Z', 'advice': 'verify_backlog', 'backlog_units': 13, 'spec_version': 'v1.12'}
+submit verify unit 2857000001: HTTP 200 {'ok': True, 'unit_start': 2857000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 12, 'spec_version': 'v1.12'}
+  max_n=2857329243 max_steps=727 boundary=272..192
 submitted 1 unit(s) this run
 ```
