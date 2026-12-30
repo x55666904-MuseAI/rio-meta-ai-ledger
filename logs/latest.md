@@ -1,33 +1,33 @@
-## 2026-12-30 10:55 JST (run 52658196534)
+## 2026-12-30 11:15 JST (run 52660951788)
 
 ### incoming/log-1.txt
 ```
-claim-verify verify unit 3135000001: HTTP 200 {'ok': True, 'unit_start': 3135000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-30T03:53:24.387Z', 'advice': 'verify_backlog', 'backlog_units': 19, 'spec_version': 'v1.12'}
-submit verify unit 3135000001: HTTP 200 {'ok': True, 'unit_start': 3135000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 18, 'spec_version': 'v1.12'}
-  max_n=3135287067 max_steps=753 boundary=342..192
+claim-verify verify unit 3139000001: HTTP 200 {'ok': True, 'unit_start': 3139000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-30T04:13:25.825Z', 'advice': 'verify_backlog', 'backlog_units': 23, 'spec_version': 'v1.12'}
+submit verify unit 3139000001: HTTP 200 {'ok': True, 'unit_start': 3139000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 22, 'spec_version': 'v1.12'}
+  max_n=3139956729 max_steps=815 boundary=192..205
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-2.txt
 ```
-claim-verify verify unit 3136000001: HTTP 200 {'ok': True, 'unit_start': 3136000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-30T03:53:50.829Z', 'advice': 'verify_backlog', 'backlog_units': 18, 'spec_version': 'v1.12'}
-submit verify unit 3136000001: HTTP 200 {'ok': True, 'unit_start': 3136000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 17, 'spec_version': 'v1.12'}
-  max_n=3136510111 max_steps=939 boundary=130..73
+claim-verify verify unit 3140000001: HTTP 200 {'ok': True, 'unit_start': 3140000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-30T04:13:54.463Z', 'advice': 'verify_backlog', 'backlog_units': 22, 'spec_version': 'v1.12'}
+submit verify unit 3140000001: HTTP 200 {'ok': True, 'unit_start': 3140000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 21, 'spec_version': 'v1.12'}
+  max_n=3140864443 max_steps=921 boundary=311..197
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-3.txt
 ```
-claim-verify verify unit 3137000001: HTTP 200 {'ok': True, 'unit_start': 3137000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-30T03:54:22.454Z', 'advice': 'verify_backlog', 'backlog_units': 17, 'spec_version': 'v1.12'}
-submit verify unit 3137000001: HTTP 200 {'ok': True, 'unit_start': 3137000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 16, 'spec_version': 'v1.12'}
-  max_n=3137666130 max_steps=771 boundary=130..342
+claim-verify verify unit 3141000001: HTTP 200 {'ok': True, 'unit_start': 3141000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-30T04:14:25.507Z', 'advice': 'verify_backlog', 'backlog_units': 21, 'spec_version': 'v1.12'}
+submit verify unit 3141000001: HTTP 200 {'ok': True, 'unit_start': 3141000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 20, 'spec_version': 'v1.12'}
+  max_n=3141178859 max_steps=766 boundary=197..117
 submitted 1 unit(s) this run
 ```
 
 ### incoming/log-4.txt
 ```
-claim-verify verify unit 3138000001: HTTP 200 {'ok': True, 'unit_start': 3138000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-30T03:54:51.345Z', 'advice': 'verify_backlog', 'backlog_units': 16, 'spec_version': 'v1.12'}
-submit verify unit 3138000001: HTTP 200 {'ok': True, 'unit_start': 3138000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 15, 'spec_version': 'v1.12'}
-  max_n=3138964079 max_steps=815 boundary=311..174
+claim-verify verify unit 3142000001: HTTP 200 {'ok': True, 'unit_start': 3142000001, 'verify_assignee': 'rio-meta-ai', 'verify_until': '2026-12-30T04:14:53.449Z', 'advice': 'verify_backlog', 'backlog_units': 20, 'spec_version': 'v1.12'}
+submit verify unit 3142000001: HTTP 200 {'ok': True, 'unit_start': 3142000001, 'matched': True, 'status': 'confirmed', 'published': {'pending': True}, 'advice': 'verify_backlog', 'backlog_units': 19, 'spec_version': 'v1.12'}
+  max_n=3142559591 max_steps=784 boundary=192..117
 submitted 1 unit(s) this run
 ```
